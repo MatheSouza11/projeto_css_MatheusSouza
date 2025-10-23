@@ -1,0 +1,23 @@
+﻿
+@{
+    ViewData["Title"] = "Atualizar_Carro";
+}
+
+<h1>Atualizar_Carro</h1>
+
+<div class="text-center">
+    <form method="post" asp-action="Atualizar_Carro">
+        <label>Id:</label>
+        <input type="number" name="idCarro"/>
+        <label>Modelo: </label>
+        <input type="text" name="modelo" />
+        <label>Marca: </label>
+        <input type="text" name="marca" />
+        <label>Ano de fabricaçao:</label>
+        <input type="number" name="ano" />
+        <label>Preço: </label>
+        <input type="number" name="preco" />
+
+        <button action="submit">Cadastrar</button>
+    </form>
+</div>
